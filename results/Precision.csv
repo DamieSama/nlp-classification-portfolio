@@ -1,0 +1,4 @@
+Precision, BBC, iPhone, MBTI
+LR, 0.97, 0.89, 0.83
+SVM, 0.98, 0.88, 0.81
+CNN, 0.94, 0.92, 0.64
